@@ -264,11 +264,10 @@ function Index() {
               <p className="mt-4 text-base leading-8 text-muted-foreground">
                 We bring together complete furnishing, furniture sourcing, space planning and interior styling. By first understanding your vision, tastes, needs and budget, we shape a space that feels considered from the first detail to the last.
               </p>
-              <div className="mt-8 flex items-center gap-4 border-t border-border pt-6">
-                <span className="font-display text-4xl text-gold">01</span>
-                <span className="max-w-sm text-sm leading-6 text-muted-foreground">
+              <div className="mt-8 border-t border-border pt-6">
+                <p className="max-w-sm text-sm leading-6 text-muted-foreground">
                   From a single-room refresh to a complete property, your space deserves a personal touch.
-                </span>
+                </p>
               </div>
             </div>
           </div>
