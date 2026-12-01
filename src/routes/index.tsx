@@ -24,11 +24,16 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import bedroomImage from "@/assets/lagos-bedroom.webp";
-import diningImage from "@/assets/lagos-dining.webp";
 import livingRoomImage from "@/assets/lagos-living-room.webp";
-import officeImage from "@/assets/lagos-office.webp";
-import readingCornerImage from "@/assets/lagos-reading-corner.webp";
+import portfolioBeautyInstallation from "@/assets/portfolio-beauty-installation.jpg.asset.json";
+import portfolioBeautyMirrors from "@/assets/portfolio-beauty-mirrors.jpg.asset.json";
+import portfolioBeautyStations from "@/assets/portfolio-beauty-stations.jpg.asset.json";
+import portfolioBeautyVanity from "@/assets/portfolio-beauty-vanity.jpg.asset.json";
+import portfolioBedroom from "@/assets/portfolio-bedroom.jpg.asset.json";
+import portfolioLoungeInstallation from "@/assets/portfolio-lounge-installation.jpg.asset.json";
+import portfolioMediaWall from "@/assets/portfolio-media-wall.jpg.asset.json";
+import portfolioMediaWallInstallation from "@/assets/portfolio-media-wall-installation.jpg.asset.json";
+import portfolioStudioFitout from "@/assets/portfolio-studio-fitout.jpg.asset.json";
 import { businessContact, createWhatsAppUrl } from "@/lib/contact";
 
 const navigation = [
@@ -73,10 +78,15 @@ const services = [
 ];
 
 const galleryItems = [
-  { title: "Living room", category: "Residential", image: livingRoomImage, alt: "Contemporary Lagos apartment living room with cream seating, olive chairs and African art" },
-  { title: "Bedroom", category: "Residential", image: bedroomImage, alt: "Warmly furnished Lagos bedroom with layered white bedding and African-inspired textile details" },
-  { title: "Dining space", category: "Residential", image: diningImage, alt: "Elegant dining room in a modern Lagos home with a walnut dining table" },
-  { title: "Office reception", category: "Commercial", image: officeImage, alt: "Contemporary Lagos office reception with a walnut desk and bright glass meeting room" },
+  { title: "Layered bedroom feature wall", category: "Residential", image: portfolioBedroom.url, alt: "Bedroom with an upholstered bed, walnut wall cladding and warm feature lighting", stage: "Project detail" },
+  { title: "Lounge feature wall", category: "Residential", image: portfolioLoungeInstallation.url, alt: "Installers fitting a feature wall and floating console in a lounge", stage: "Installation in progress" },
+  { title: "Illuminated mirror stations", category: "Commercial", image: portfolioBeautyMirrors.url, alt: "Beauty studio interior with illuminated oval mirrors and individual styling stations", stage: "Finished interior detail" },
+  { title: "Black-and-gold vanity", category: "Commercial", image: portfolioBeautyVanity.url, alt: "Black vanity cabinets with gold trim and full-length mirrors in a beauty studio", stage: "Finished interior detail" },
+  { title: "Timber dressing stations", category: "Commercial", image: portfolioBeautyStations.url, alt: "Timber slat wall, illuminated mirrors and matching cabinets during installation", stage: "Installation in progress" },
+  { title: "Beauty studio installation", category: "Commercial", image: portfolioBeautyInstallation.url, alt: "Beauty studio fitting-out with mirrored stations and materials on the floor", stage: "Installation in progress" },
+  { title: "Studio fit-out", category: "Commercial", image: portfolioStudioFitout.url, alt: "Commercial studio fit-out with built-in timber shelving, finished ceiling lights and installers", stage: "Installation in progress" },
+  { title: "Media wall fitting", category: "Residential", image: portfolioMediaWallInstallation.url, alt: "Residential media wall during installation with tools and visible cabling", stage: "Installation in progress" },
+  { title: "Living room media wall", category: "Residential", image: portfolioMediaWall.url, alt: "Finished living room media wall with warm timber battens, display shelving and television", stage: "Finished interior detail" },
 ];
 
 const values = [
@@ -234,6 +244,9 @@ function Index() {
             <span className="h-px w-12 bg-gold" />
             MADE FOR THE WAY YOU LIVE
           </div>
+          <div className="absolute bottom-8 left-10 z-10 text-xs text-background/85 md:left-16 lg:left-24">
+            Illustrative design concept
+          </div>
         </section>
 
         <section id="about" className="scroll-mt-24 px-5 py-20 md:px-10 md:py-28 lg:px-14">
@@ -241,16 +254,16 @@ function Index() {
             <div className="relative mx-auto w-full max-w-lg">
               <div className="gallery-image aspect-[4/5] overflow-hidden">
                 <img
-                  src={readingCornerImage}
-                  alt="A welcoming reading corner in a modern Ajah home, with an olive chair, brass lamp and African contemporary art"
+                  src={portfolioMediaWall.url}
+                  alt="Finished living room media wall with warm timber battens, display shelving and television"
                   loading="lazy"
                   decoding="async"
                   className="size-full object-cover"
                 />
               </div>
               <div className="absolute -bottom-5 right-0 max-w-[15rem] border-l-2 border-gold bg-background px-5 py-4 shadow-sm md:-right-8">
-                <p className="font-display text-xl">A little more you.</p>
-                <p className="mt-1 text-xs text-muted-foreground">Thoughtfully considered, beautifully lived in.</p>
+                <p className="font-display text-xl">A considered detail.</p>
+                <p className="mt-1 text-xs text-muted-foreground">A finished living room from our project portfolio.</p>
               </div>
             </div>
             <div className="pt-2 lg:py-8">
@@ -306,8 +319,8 @@ function Index() {
           <div className="mx-auto max-w-6xl">
             <div className="mb-10 flex flex-col justify-between gap-7 md:flex-row md:items-end">
               <div>
-                <p className="mb-4 text-xs font-semibold uppercase text-primary">A glimpse of what’s possible</p>
-                <h2 className="font-display text-5xl leading-none md:text-6xl">Spaces we love</h2>
+                <p className="mb-4 text-xs font-semibold uppercase text-primary">Residential & commercial interiors</p>
+                <h2 className="font-display text-5xl leading-none md:text-6xl">Selected work</h2>
               </div>
               <div className="flex flex-wrap gap-2" role="group" aria-label="Filter design inspiration">
                 {["All spaces", "Residential", "Commercial"].map((filter) => (
@@ -326,12 +339,12 @@ function Index() {
               </div>
             </div>
             <p className="mb-6 max-w-3xl border-l-2 border-gold pl-4 text-sm leading-6 text-muted-foreground">
-              Illustrative design concepts created for this site. These images are not presented as completed P.D. Interior Concepts client projects.
+              Project photos supplied by P.D. Interior Concepts. Images marked “Installation in progress” show work during fitting; other photos highlight finished spaces or details.
             </p>
             <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
               {visibleGallery.map((item, index) => (
                 <figure key={item.title} className={index % 2 === 1 ? "sm:mt-10" : ""}>
-                  <div className="gallery-image aspect-[4/3] overflow-hidden bg-muted">
+                  <div className="gallery-image aspect-[4/5] overflow-hidden bg-muted">
                     <img
                       src={item.image}
                       alt={item.alt}
@@ -343,7 +356,7 @@ function Index() {
                   <figcaption className="flex items-start justify-between gap-3 border-b border-border py-4">
                     <span>
                       <span className="block font-display text-2xl">{item.title}</span>
-                      <span className="mt-1 block text-xs text-muted-foreground">{item.category} · Illustrative concept</span>
+                      <span className="mt-1 block text-xs text-muted-foreground">{item.category} · {item.stage}</span>
                     </span>
                     <ArrowUpRight aria-hidden="true" className="mt-2 size-4 shrink-0 text-gold" />
                   </figcaption>
@@ -431,7 +444,7 @@ function Index() {
                   <span className="flex items-center gap-4">
                     <Phone aria-hidden="true" className="size-5 text-accent" />
                     <span>
-                      <span className="block text-xs text-primary-foreground/70">Call or WhatsApp</span>
+                      <span className="block text-xs text-primary-foreground/70">Phone</span>
                       <span className="mt-1 block text-base font-semibold">{businessContact.displayPhone}</span>
                     </span>
                   </span>
