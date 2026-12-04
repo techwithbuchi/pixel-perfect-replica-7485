@@ -143,14 +143,12 @@ function Index() {
     <div id="top" className="min-h-screen bg-background text-foreground">
       <header className="site-header sticky top-0 z-50 border-b border-border/80">
         <div className="relative mx-auto flex max-w-[1440px] items-center justify-between gap-5 px-5 py-4 md:px-10 lg:px-14">
-          <a href="#top" aria-label="P.D. Interior Concepts home" className="group flex shrink-0 items-center gap-3">
-            <span className="flex size-11 items-center justify-center border border-gold font-display text-xl font-semibold text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-              PD
-            </span>
-            <span className="leading-tight">
-              <span className="block text-sm font-bold">P.D. INTERIOR</span>
-              <span className="block text-xs text-muted-foreground">CONCEPTS · AJAH, LAGOS</span>
-            </span>
+          <a href="#top" aria-label="P.D. Interior Concepts home" className="group flex shrink-0 items-center">
+            <img
+              src="/pd-interior-concepts-logo.jpg"
+              alt="P.D. Interior Concepts — Your Space, Our Creativity, Your Comfort."
+              className="h-12 w-[124px] object-contain sm:h-14 sm:w-[145px] lg:h-16 lg:w-[165px]"
+            />
           </a>
 
           <nav
