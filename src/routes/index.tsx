@@ -27,15 +27,15 @@ import {
 
 import { Button } from "@/components/ui/button";
 import livingRoomImage from "@/assets/lagos-living-room.webp";
-import portfolioBeautyInstallation from "@/assets/portfolio-beauty-installation.jpg.asset.json";
-import portfolioBeautyMirrors from "@/assets/portfolio-beauty-mirrors.jpg.asset.json";
-import portfolioBeautyStations from "@/assets/portfolio-beauty-stations.jpg.asset.json";
-import portfolioBeautyVanity from "@/assets/portfolio-beauty-vanity.jpg.asset.json";
-import portfolioBedroom from "@/assets/portfolio-bedroom.jpg.asset.json";
-import portfolioLoungeInstallation from "@/assets/portfolio-lounge-installation.jpg.asset.json";
-import portfolioMediaWall from "@/assets/portfolio-media-wall.jpg.asset.json";
-import portfolioMediaWallInstallation from "@/assets/portfolio-media-wall-installation.jpg.asset.json";
-import portfolioStudioFitout from "@/assets/portfolio-studio-fitout.jpg.asset.json";
+import portfolioBeautyInstallation from "@/assets/portfolio-beauty-installation.jpg";
+import portfolioBeautyMirrors from "@/assets/portfolio-beauty-mirrors.jpg";
+import portfolioBeautyStations from "@/assets/portfolio-beauty-stations.jpg";
+import portfolioBeautyVanity from "@/assets/portfolio-beauty-vanity.jpg";
+import portfolioBedroom from "@/assets/portfolio-bedroom.jpg";
+import portfolioLoungeInstallation from "@/assets/portfolio-lounge-installation.jpg";
+import portfolioMediaWall from "@/assets/portfolio-media-wall.jpg";
+import portfolioMediaWallInstallation from "@/assets/portfolio-media-wall-installation.jpg";
+import portfolioStudioFitout from "@/assets/portfolio-studio-fitout.jpg";
 import { businessContact, createWhatsAppUrl, socialLinks } from "@/lib/contact";
 
 const navigation = [
@@ -80,15 +80,15 @@ const services = [
 ];
 
 const galleryItems = [
-  { title: "Layered bedroom feature wall", category: "Residential", image: portfolioBedroom.url, alt: "Bedroom with an upholstered bed, walnut wall cladding and warm feature lighting", stage: "Project detail" },
-  { title: "Lounge feature wall", category: "Residential", image: portfolioLoungeInstallation.url, alt: "Installers fitting a feature wall and floating console in a lounge", stage: "Installation in progress" },
-  { title: "Illuminated mirror stations", category: "Commercial", image: portfolioBeautyMirrors.url, alt: "Beauty studio interior with illuminated oval mirrors and individual styling stations", stage: "Finished interior detail" },
-  { title: "Black-and-gold vanity", category: "Commercial", image: portfolioBeautyVanity.url, alt: "Black vanity cabinets with gold trim and full-length mirrors in a beauty studio", stage: "Finished interior detail" },
-  { title: "Timber dressing stations", category: "Commercial", image: portfolioBeautyStations.url, alt: "Timber slat wall, illuminated mirrors and matching cabinets during installation", stage: "Installation in progress" },
-  { title: "Beauty studio installation", category: "Commercial", image: portfolioBeautyInstallation.url, alt: "Beauty studio fitting-out with mirrored stations and materials on the floor", stage: "Installation in progress" },
-  { title: "Studio fit-out", category: "Commercial", image: portfolioStudioFitout.url, alt: "Commercial studio fit-out with built-in timber shelving, finished ceiling lights and installers", stage: "Installation in progress" },
-  { title: "Media wall fitting", category: "Residential", image: portfolioMediaWallInstallation.url, alt: "Residential media wall during installation with tools and visible cabling", stage: "Installation in progress" },
-  { title: "Living room media wall", category: "Residential", image: portfolioMediaWall.url, alt: "Finished living room media wall with warm timber battens, display shelving and television", stage: "Finished interior detail" },
+  { title: "Layered bedroom feature wall", category: "Residential", image: portfolioBedroom, alt: "Bedroom with an upholstered bed, walnut wall cladding and warm feature lighting", stage: "Project detail" },
+  { title: "Lounge feature wall", category: "Residential", image: portfolioLoungeInstallation, alt: "Installers fitting a feature wall and floating console in a lounge", stage: "Installation in progress" },
+  { title: "Illuminated mirror stations", category: "Commercial", image: portfolioBeautyMirrors, alt: "Beauty studio interior with illuminated oval mirrors and individual styling stations", stage: "Finished interior detail" },
+  { title: "Black-and-gold vanity", category: "Commercial", image: portfolioBeautyVanity, alt: "Black vanity cabinets with gold trim and full-length mirrors in a beauty studio", stage: "Finished interior detail" },
+  { title: "Timber dressing stations", category: "Commercial", image: portfolioBeautyStations, alt: "Timber slat wall, illuminated mirrors and matching cabinets during installation", stage: "Installation in progress" },
+  { title: "Beauty studio installation", category: "Commercial", image: portfolioBeautyInstallation, alt: "Beauty studio fitting-out with mirrored stations and materials on the floor", stage: "Installation in progress" },
+  { title: "Studio fit-out", category: "Commercial", image: portfolioStudioFitout, alt: "Commercial studio fit-out with built-in timber shelving, finished ceiling lights and installers", stage: "Installation in progress" },
+  { title: "Media wall fitting", category: "Residential", image: portfolioMediaWallInstallation, alt: "Residential media wall during installation with tools and visible cabling", stage: "Installation in progress" },
+  { title: "Living room media wall", category: "Residential", image: portfolioMediaWall, alt: "Finished living room media wall with warm timber battens, display shelving and television", stage: "Finished interior detail" },
 ];
 
 const values = [
@@ -254,7 +254,7 @@ function Index() {
             <div className="relative mx-auto w-full max-w-lg">
               <div className="gallery-image aspect-[4/5] overflow-hidden">
                 <img
-                  src={portfolioMediaWall.url}
+                  src={portfolioMediaWall}
                   alt="Finished living room media wall with warm timber battens, display shelving and television"
                   loading="lazy"
                   decoding="async"
