@@ -9,8 +9,10 @@ import {
   Check,
   ClipboardCheck,
   Compass,
+  Facebook,
   Heart,
   House,
+  Instagram,
   Layers3,
   Lightbulb,
   Mail,
@@ -34,7 +36,7 @@ import portfolioLoungeInstallation from "@/assets/portfolio-lounge-installation.
 import portfolioMediaWall from "@/assets/portfolio-media-wall.jpg.asset.json";
 import portfolioMediaWallInstallation from "@/assets/portfolio-media-wall-installation.jpg.asset.json";
 import portfolioStudioFitout from "@/assets/portfolio-studio-fitout.jpg.asset.json";
-import { businessContact, createWhatsAppUrl } from "@/lib/contact";
+import { businessContact, createWhatsAppUrl, socialLinks } from "@/lib/contact";
 
 const navigation = [
   { label: "About", href: "#about" },
@@ -490,7 +492,16 @@ function Index() {
             <h2 className="text-xs font-semibold uppercase text-gold">Say hello</h2>
             <a href={`mailto:${businessContact.email}`} className="mt-4 block break-all text-sm text-background/80 transition-colors hover:text-background">{businessContact.email}</a>
             <a href={`tel:${businessContact.phoneE164}`} className="mt-2 block text-sm text-background/80 transition-colors hover:text-background">{businessContact.displayPhone}</a>
-            <p className="mt-4 text-xs leading-5 text-background/60">Instagram and Facebook links will be added when the official accounts are available.</p>
+            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-background/80">
+              <a href={socialLinks.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-background">
+                <Instagram aria-hidden="true" className="size-4" />
+                Instagram
+              </a>
+              <a href={socialLinks.facebook} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 transition-colors hover:text-background">
+                <Facebook aria-hidden="true" className="size-4" />
+                Facebook
+              </a>
+            </div>
           </div>
         </div>
         <div className="mx-auto flex max-w-6xl flex-col gap-2 pt-5 text-xs text-background/60 sm:flex-row sm:items-center sm:justify-between">

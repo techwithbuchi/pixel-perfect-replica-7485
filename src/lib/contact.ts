@@ -8,6 +8,11 @@ export const businessContact = {
   address: "MB 105, Abraham Adesanya Housing Estate, Ajah, Lagos, Nigeria.",
 } as const;
 
+export const socialLinks = {
+  instagram: "https://www.instagram.com/pdinteriorsconcepts?utm_source=qr&hvrq=MTBrbXY4MjBnY3UxYw==",
+  facebook: "https://www.facebook.com/share/1FGwZWefyR/",
+} as const;
+
 export function createWhatsAppUrl(): string {
   return `https://wa.me/${businessContact.whatsappNumber}?text=${encodeURIComponent(businessContact.whatsappMessage)}`;
 }
