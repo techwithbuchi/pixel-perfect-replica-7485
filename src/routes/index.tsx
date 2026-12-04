@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import newHomeImage from "@/assets/lagos-bedroom.webp";
 import livingRoomImage from "@/assets/lagos-living-room.webp";
 import portfolioBeautyInstallation from "@/assets/portfolio-beauty-installation.jpg";
 import portfolioBeautyMirrors from "@/assets/portfolio-beauty-mirrors.jpg";
@@ -42,6 +43,7 @@ const navigation = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Gallery", href: "#gallery" },
+  { label: "New home", href: "#new-home" },
   { label: "Our approach", href: "#approach" },
   { label: "Contact", href: "#contact" },
 ];
@@ -80,15 +82,15 @@ const services = [
 ];
 
 const galleryItems = [
-  { title: "Layered bedroom feature wall", category: "Residential", image: portfolioBedroom, alt: "Bedroom with an upholstered bed, walnut wall cladding and warm feature lighting", stage: "Project detail" },
+  { title: "Layered bedroom feature wall", category: "Residential", image: portfolioBedroom, alt: "Completed bedroom with an upholstered bed, walnut wall cladding and warm feature lighting", stage: "Completed project" },
+  { title: "Living room media wall", category: "Residential", image: portfolioMediaWall, alt: "Completed living room media wall with warm timber battens, display shelving and television", stage: "Completed project" },
+  { title: "Black-and-gold vanity", category: "Commercial", image: portfolioBeautyVanity, alt: "Completed black vanity cabinets with gold trim and full-length mirrors in a beauty studio", stage: "Completed project" },
+  { title: "Illuminated mirror stations", category: "Commercial", image: portfolioBeautyMirrors, alt: "Completed beauty studio interior with illuminated oval mirrors and individual styling stations", stage: "Completed project" },
   { title: "Lounge feature wall", category: "Residential", image: portfolioLoungeInstallation, alt: "Installers fitting a feature wall and floating console in a lounge", stage: "Installation in progress" },
-  { title: "Illuminated mirror stations", category: "Commercial", image: portfolioBeautyMirrors, alt: "Beauty studio interior with illuminated oval mirrors and individual styling stations", stage: "Finished interior detail" },
-  { title: "Black-and-gold vanity", category: "Commercial", image: portfolioBeautyVanity, alt: "Black vanity cabinets with gold trim and full-length mirrors in a beauty studio", stage: "Finished interior detail" },
   { title: "Timber dressing stations", category: "Commercial", image: portfolioBeautyStations, alt: "Timber slat wall, illuminated mirrors and matching cabinets during installation", stage: "Installation in progress" },
   { title: "Beauty studio installation", category: "Commercial", image: portfolioBeautyInstallation, alt: "Beauty studio fitting-out with mirrored stations and materials on the floor", stage: "Installation in progress" },
   { title: "Studio fit-out", category: "Commercial", image: portfolioStudioFitout, alt: "Commercial studio fit-out with built-in timber shelving, finished ceiling lights and installers", stage: "Installation in progress" },
   { title: "Media wall fitting", category: "Residential", image: portfolioMediaWallInstallation, alt: "Residential media wall during installation with tools and visible cabling", stage: "Installation in progress" },
-  { title: "Living room media wall", category: "Residential", image: portfolioMediaWall, alt: "Finished living room media wall with warm timber battens, display shelving and television", stage: "Finished interior detail" },
 ];
 
 const values = [
@@ -144,13 +146,17 @@ function Index() {
   return (
     <div id="top" className="min-h-screen bg-background text-foreground">
       <header className="site-header sticky top-0 z-50 border-b border-border/80">
-        <div className="relative mx-auto flex max-w-[1440px] items-center justify-between gap-5 px-5 py-4 md:px-10 lg:px-14">
-          <a href="#top" aria-label="P.D. Interior Concepts home" className="group flex shrink-0 items-center">
-            <img
-              src="/pd-interior-concepts-logo.jpg"
-              alt="P.D. Interior Concepts — Your Space, Our Creativity, Your Comfort."
-              className="h-12 w-[124px] object-contain sm:h-14 sm:w-[145px] lg:h-16 lg:w-[165px]"
-            />
+        <div className="relative mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 py-2.5 md:px-10 lg:px-14">
+          <a href="#top" aria-label="P.D. Interior Concepts home" className="group flex shrink-0 items-center gap-2.5">
+            <span aria-hidden="true" className="relative grid size-9 place-items-center border border-gold text-primary after:absolute after:inset-1 after:border after:border-gold/40">
+              <span className="relative font-display text-base font-semibold tracking-[-0.12em]">
+                P<span className="text-gold">D</span>
+              </span>
+            </span>
+            <span className="leading-none">
+              <span className="block font-display text-[17px] font-semibold tracking-wide">P.D. Interior</span>
+              <span className="mt-1.5 block text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">Concepts · Ajah, Lagos</span>
+            </span>
           </a>
 
           <nav
@@ -194,7 +200,7 @@ function Index() {
       </header>
 
       <main>
-        <section className="hero relative flex min-h-[76vh] items-center overflow-hidden md:min-h-[min(820px,86vh)]" aria-labelledby="hero-title">
+        <section className="hero relative flex min-h-[min(620px,78svh)] items-center overflow-hidden md:min-h-[min(780px,88svh)]" aria-labelledby="hero-title">
           <img
             className="hero-image size-full object-cover"
             src={livingRoomImage}
@@ -202,28 +208,28 @@ function Index() {
             fetchPriority="high"
           />
           <div className="hero-frame" aria-hidden="true" />
-          <div className="hero-copy relative z-10 mx-auto w-full max-w-[1440px] px-8 py-20 text-background md:px-16 lg:px-24">
-            <p className="mb-7 flex items-center gap-3 text-xs font-semibold uppercase">
+          <div className="hero-copy relative z-10 mx-auto w-full max-w-[1440px] px-6 py-14 text-background md:px-16 md:py-16 lg:px-24">
+            <p className="mb-5 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.12em] sm:text-xs">
               <span className="h-px w-10 bg-gold" />
               Ajah, Lagos · Interior decoration & furnishing
             </p>
-            <h1 id="hero-title" className="max-w-4xl font-display text-6xl font-medium leading-[0.9] md:text-8xl">
+            <h1 id="hero-title" className="max-w-4xl font-display text-5xl font-medium leading-[0.9] sm:text-6xl md:text-8xl">
               <span className="block">P.D. Interior</span>
               <span className="block text-gold">Concepts</span>
             </h1>
-            <p className="mt-6 max-w-2xl font-display text-2xl md:text-3xl">
+            <p className="mt-5 max-w-2xl font-display text-xl sm:text-2xl md:text-3xl">
               Complete Interior Decoration & Furnishing
             </p>
-            <p className="mt-2 font-display text-xl italic text-background/90">
+            <p className="mt-1 font-display text-lg italic text-background/90 sm:text-xl">
               “Your Space, Our Creativity, Your Comfort.”
             </p>
-            <p className="mt-6 max-w-xl text-sm leading-7 text-background/85 md:text-base">
+            <p className="mt-4 max-w-xl text-sm leading-6 text-background/85 md:text-base md:leading-7">
               Transforming ordinary spaces into beautiful, functional and comfortable environments. From complete home furnishing to elegant interior styling, we bring your vision to life.
             </p>
-            <div className="mt-9 flex flex-wrap items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-3">
               <Button asChild size="lg" className="h-12 rounded-none px-6">
                 <a href={createWhatsAppUrl()} target="_blank" rel="noreferrer">
-                  Let’s transform your space
+                  Let’s Transform Your Space
                   <ArrowUpRight aria-hidden="true" />
                 </a>
               </Button>
@@ -234,7 +240,7 @@ function Index() {
                 className="h-12 rounded-none border-background/60 bg-transparent px-6 text-background shadow-none hover:bg-background/10 hover:text-background"
               >
                 <a href="#gallery">
-                  Explore our spaces
+                  Explore Our Spaces
                   <ArrowDownRight aria-hidden="true" />
                 </a>
               </Button>
@@ -249,35 +255,35 @@ function Index() {
           </div>
         </section>
 
-        <section id="about" className="scroll-mt-24 px-5 py-20 md:px-10 md:py-28 lg:px-14">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+        <section id="about" className="scroll-mt-20 px-5 py-12 md:px-10 md:py-20 lg:px-14">
+          <div className="mx-auto grid max-w-6xl items-center gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
             <div className="relative mx-auto w-full max-w-lg">
-              <div className="gallery-image aspect-[4/5] overflow-hidden">
+              <div className="gallery-image aspect-[4/3] overflow-hidden sm:aspect-[4/5]">
                 <img
                   src={portfolioMediaWall}
-                  alt="Finished living room media wall with warm timber battens, display shelving and television"
+                  alt="Completed P.D. Interior Concepts living room media wall with warm timber battens and display shelving"
                   loading="lazy"
                   decoding="async"
                   className="size-full object-cover"
                 />
               </div>
-              <div className="absolute -bottom-5 right-0 max-w-[15rem] border-l-2 border-gold bg-background px-5 py-4 shadow-sm md:-right-8">
-                <p className="font-display text-xl">A considered detail.</p>
-                <p className="mt-1 text-xs text-muted-foreground">A finished living room from our project portfolio.</p>
+              <div className="absolute -bottom-3 right-0 max-w-[13rem] border-l-2 border-gold bg-background px-4 py-3 shadow-sm sm:-right-4">
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-primary">Completed project</p>
+                <p className="mt-1 font-display text-lg">A considered detail.</p>
               </div>
             </div>
             <div className="pt-2 lg:py-8">
-              <p className="mb-4 text-xs font-semibold uppercase text-primary">A Lagos home, your way</p>
-              <h2 className="max-w-xl font-display text-5xl leading-[0.98] md:text-6xl">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">A Lagos home, your way</p>
+              <h2 className="max-w-xl font-display text-4xl leading-[0.98] md:text-5xl">
                 Creating spaces that feel like home.
               </h2>
-              <p className="mt-7 text-base leading-8 text-muted-foreground">
-                P.D. Interior Concepts is an interior decoration and furnishing business committed to transforming residential and commercial spaces into beautiful, comfortable and functional environments.
+              <p className="mt-5 text-sm leading-6 text-muted-foreground md:text-base md:leading-7">
+                P.D. Interior Concepts creates beautiful, comfortable and functional homes and commercial spaces across Lagos.
               </p>
-              <p className="mt-4 text-base leading-8 text-muted-foreground">
-                We bring together complete furnishing, furniture sourcing, space planning and interior styling. By first understanding your vision, tastes, needs and budget, we shape a space that feels considered from the first detail to the last.
+              <p className="mt-3 text-sm leading-6 text-muted-foreground md:text-base md:leading-7">
+                From furniture sourcing and space planning to complete furnishing and styling, we shape each space around your vision, needs and budget.
               </p>
-              <div className="mt-8 border-t border-border pt-6">
+              <div className="mt-6 border-t border-border pt-4">
                 <p className="max-w-sm text-sm leading-6 text-muted-foreground">
                   From a single-room refresh to a complete property, your space deserves a personal touch.
                 </p>
@@ -286,28 +292,28 @@ function Index() {
           </div>
         </section>
 
-        <section id="services" className="scroll-mt-24 bg-secondary px-5 py-20 md:px-10 md:py-28 lg:px-14">
+        <section id="services" className="scroll-mt-20 bg-secondary px-5 py-12 md:px-10 md:py-20 lg:px-14">
           <div className="mx-auto max-w-6xl">
-            <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
               <div>
-                <p className="mb-4 text-xs font-semibold uppercase text-primary">Thoughtful from start to finish</p>
-                <h2 className="font-display text-5xl leading-none md:text-6xl">What we do</h2>
+                <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">Thoughtful from start to finish</p>
+                <h2 className="font-display text-4xl leading-none md:text-5xl">What we do</h2>
               </div>
               <p className="max-w-md text-sm leading-7 text-muted-foreground">
                 The right details bring a room together. We help you plan, furnish and style spaces that work beautifully for everyday life.
               </p>
             </div>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-2 gap-2.5 sm:gap-3 lg:grid-cols-3">
               {services.map((service) => {
                 const Icon = service.icon;
                 return (
-                  <article key={service.number} className="group flex min-h-56 flex-col border border-border bg-background p-6 transition-colors hover:border-gold">
-                    <div className="mb-7 flex items-center justify-between">
-                      <span className="font-display text-2xl text-gold">{service.number}</span>
-                      <Icon aria-hidden="true" className="size-6 text-primary transition-transform group-hover:-translate-y-1" />
+                  <article key={service.number} className={`group flex min-h-40 flex-col border border-border bg-background p-3.5 transition-colors hover:border-gold sm:min-h-48 sm:p-5 ${service.number === "05" ? "col-span-2 lg:col-span-1" : ""}`}>
+                    <div className="mb-4 flex items-center justify-between sm:mb-5">
+                      <span className="font-display text-xl text-gold sm:text-2xl">{service.number}</span>
+                      <Icon aria-hidden="true" className="size-5 text-primary transition-transform group-hover:-translate-y-1 sm:size-6" />
                     </div>
-                    <h3 className="font-display text-2xl leading-tight">{service.title}</h3>
-                    <p className="mt-3 text-sm leading-6 text-muted-foreground">{service.description}</p>
+                    <h3 className="font-display text-lg leading-tight sm:text-2xl">{service.title}</h3>
+                    <p className="mt-2 text-xs leading-5 text-muted-foreground sm:mt-3 sm:text-sm sm:leading-6">{service.description}</p>
                   </article>
                 );
               })}
@@ -315,14 +321,14 @@ function Index() {
           </div>
         </section>
 
-        <section id="gallery" className="scroll-mt-24 px-5 py-20 md:px-10 md:py-28 lg:px-14">
+        <section id="gallery" className="scroll-mt-20 px-5 py-12 md:px-10 md:py-20 lg:px-14">
           <div className="mx-auto max-w-6xl">
-            <div className="mb-10 flex flex-col justify-between gap-7 md:flex-row md:items-end">
+            <div className="mb-7 flex flex-col justify-between gap-5 md:flex-row md:items-end">
               <div>
-                <p className="mb-4 text-xs font-semibold uppercase text-primary">Residential & commercial interiors</p>
-                <h2 className="font-display text-5xl leading-none md:text-6xl">Selected work</h2>
+                <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">Residential & commercial interiors</p>
+                <h2 className="font-display text-4xl leading-none md:text-5xl">Selected projects</h2>
               </div>
-              <div className="flex flex-wrap gap-2" role="group" aria-label="Filter design inspiration">
+              <div className="flex flex-wrap gap-2" role="group" aria-label="Filter project gallery">
                 {["All spaces", "Residential", "Commercial"].map((filter) => (
                   <Button
                     key={filter}
@@ -338,13 +344,13 @@ function Index() {
                 ))}
               </div>
             </div>
-            <p className="mb-6 max-w-3xl border-l-2 border-gold pl-4 text-sm leading-6 text-muted-foreground">
-              Project photos supplied by P.D. Interior Concepts. Images marked “Installation in progress” show work during fitting; other photos highlight finished spaces or details.
+            <p className="mb-5 max-w-3xl border-l-2 border-gold pl-4 text-sm leading-6 text-muted-foreground">
+              A selection of completed spaces and studio installations in progress, photographed by P.D. Interior Concepts.
             </p>
-            <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-2 gap-x-3 gap-y-6 sm:gap-x-5 sm:gap-y-8 lg:grid-cols-4">
               {visibleGallery.map((item, index) => (
-                <figure key={item.title} className={index % 2 === 1 ? "sm:mt-10" : ""}>
-                  <div className="gallery-image aspect-[4/5] overflow-hidden bg-muted">
+                <figure key={item.title} className={index % 2 === 1 ? "lg:mt-10" : ""}>
+                  <div className="gallery-image relative aspect-[4/5] overflow-hidden bg-muted">
                     <img
                       src={item.image}
                       alt={item.alt}
@@ -352,11 +358,14 @@ function Index() {
                       decoding="async"
                       className="size-full object-cover"
                     />
+                    <span className="absolute left-2 top-2 bg-foreground/90 px-2 py-1 text-[9px] font-semibold uppercase tracking-wider text-background sm:left-3 sm:top-3 sm:text-[10px]">
+                      {item.stage}
+                    </span>
                   </div>
                   <figcaption className="flex items-start justify-between gap-3 border-b border-border py-4">
                     <span>
-                      <span className="block font-display text-2xl">{item.title}</span>
-                      <span className="mt-1 block text-xs text-muted-foreground">{item.category} · {item.stage}</span>
+                      <span className="block font-display text-lg leading-tight sm:text-2xl">{item.title}</span>
+                      <span className="mt-1 block text-[10px] text-muted-foreground sm:text-xs">{item.category}</span>
                     </span>
                     <ArrowUpRight aria-hidden="true" className="mt-2 size-4 shrink-0 text-gold" />
                   </figcaption>
@@ -366,33 +375,33 @@ function Index() {
           </div>
         </section>
 
-        <section id="approach" className="scroll-mt-24 border-y border-border bg-background px-5 py-20 md:px-10 md:py-28 lg:px-14">
+        <section id="approach" className="scroll-mt-20 border-y border-border bg-background px-5 py-12 md:px-10 md:py-20 lg:px-14">
           <div className="mx-auto max-w-6xl">
-            <div className="mb-12 max-w-2xl">
-              <p className="mb-4 text-xs font-semibold uppercase text-primary">What guides our work</p>
-              <h2 className="font-display text-5xl leading-none md:text-6xl">Our vision & mission</h2>
+            <div className="mb-8 max-w-2xl">
+              <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">What guides our work</p>
+              <h2 className="font-display text-4xl leading-none md:text-5xl">Our vision & mission</h2>
             </div>
             <div className="grid gap-0 md:grid-cols-2">
-              <article className="border-y border-border py-8 md:border-r md:pr-12 md:py-10">
-                <p className="mb-4 text-xs font-semibold uppercase text-gold">Our vision</p>
-                <p className="max-w-xl font-display text-3xl leading-snug">
+              <article className="border-y border-border py-6 md:border-r md:pr-12 md:py-8">
+                <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-gold">Our vision</p>
+                <p className="max-w-xl font-display text-xl leading-relaxed md:text-2xl">
                   To become a recognised and trusted interior decoration and furnishing brand known for creativity, quality, professionalism and customer satisfaction.
                 </p>
               </article>
-              <article className="border-b border-border py-8 md:pl-12 md:py-10">
-                <p className="mb-4 text-xs font-semibold uppercase text-gold">Our mission</p>
-                <p className="max-w-xl font-display text-3xl leading-snug">
+              <article className="border-b border-border py-6 md:pl-12 md:py-8">
+                <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-gold">Our mission</p>
+                <p className="max-w-xl font-display text-xl leading-relaxed md:text-2xl">
                   To provide quality interior solutions that balance beauty, comfort and function while respecting each client’s preferences and budget.
                 </p>
               </article>
             </div>
-            <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
               {values.map((value) => {
                 const Icon = value.icon;
                 return (
-                  <div key={value.title} className="flex items-center gap-4 border-b border-border py-4">
-                    <Icon aria-hidden="true" className="size-5 shrink-0 text-gold" />
-                    <p className="text-sm font-semibold">{value.title}</p>
+                  <div key={value.title} className="flex items-center gap-2.5 border-b border-border py-3 sm:gap-4 sm:py-4">
+                    <Icon aria-hidden="true" className="size-4 shrink-0 text-gold sm:size-5" />
+                    <p className="text-xs font-semibold sm:text-sm">{value.title}</p>
                   </div>
                 );
               })}
@@ -400,38 +409,56 @@ function Index() {
           </div>
         </section>
 
-        <section className="px-5 py-20 md:px-10 md:py-28 lg:px-14">
-          <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+        <section id="new-home" className="scroll-mt-20 bg-secondary/60 px-5 py-10 md:px-10 md:py-14 lg:px-14">
+          <div className="mx-auto grid max-w-6xl items-center gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
+            <figure className="relative overflow-hidden">
+              <img
+                src={newHomeImage}
+                alt="Illustrative warm contemporary bedroom with natural wood, soft cream bedding and gentle lighting"
+                loading="lazy"
+                decoding="async"
+                className="aspect-[16/10] w-full object-cover lg:aspect-[4/3]"
+              />
+              <figcaption className="absolute bottom-3 left-3 bg-background/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-wider text-foreground sm:text-[10px]">
+                Illustrative design concept
+              </figcaption>
+            </figure>
             <div>
-              <p className="mb-4 text-xs font-semibold uppercase text-primary">Made for people and places</p>
-              <h2 className="font-display text-5xl leading-[0.98] md:text-6xl">Designed around your needs.</h2>
-              <p className="mt-5 max-w-md text-sm leading-7 text-muted-foreground">
-                From a new home to a growing workplace, every space deserves a thoughtful approach.
+              <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-primary">A new home, made yours</p>
+              <h2 className="font-display text-4xl leading-[0.98] md:text-5xl">Just Moved Into a New Home?</h2>
+              <p className="mt-4 max-w-xl text-sm leading-6 text-muted-foreground md:text-base md:leading-7">
+                Let's help you transform your new space into a beautiful, comfortable home. From furniture sourcing to complete interior furnishing, we'll help bring your vision to life.
               </p>
+              <Button asChild size="lg" className="mt-5 h-11 rounded-none px-5">
+                <a href={createWhatsAppUrl(businessContact.newHomeWhatsAppMessage)} target="_blank" rel="noreferrer">
+                  Let's Furnish Your Home
+                  <ArrowUpRight aria-hidden="true" />
+                </a>
+              </Button>
+              <ul aria-label="Who we work with" className="mt-5 grid gap-x-4 gap-y-2 sm:grid-cols-2">
+                {clients.map((client) => (
+                  <li key={client} className="flex items-start gap-2 text-xs leading-5 text-muted-foreground">
+                    <Check aria-hidden="true" className="mt-0.5 size-3.5 shrink-0 text-gold" />
+                    <span>{client}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <ul className="grid gap-x-8 sm:grid-cols-2">
-              {clients.map((client) => (
-                <li key={client} className="flex items-start gap-3 border-b border-border py-4 text-sm leading-6">
-                  <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
-                  <span>{client}</span>
-                </li>
-              ))}
-            </ul>
           </div>
         </section>
 
-        <section id="contact" className="scroll-mt-24 bg-primary px-5 py-20 text-primary-foreground md:px-10 md:py-28 lg:px-14">
+        <section id="contact" className="scroll-mt-20 bg-primary px-5 py-12 text-primary-foreground md:px-10 md:py-20 lg:px-14">
           <div className="mx-auto max-w-6xl">
-            <div className="grid gap-12 lg:grid-cols-[1fr_0.82fr] lg:items-end">
+            <div className="grid gap-8 lg:grid-cols-[1fr_0.82fr] lg:items-end">
               <div>
-                <p className="mb-4 text-xs font-semibold uppercase text-accent">Let’s begin with a conversation</p>
-                <h2 className="max-w-3xl font-display text-5xl leading-[0.95] md:text-7xl">
+                <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-accent">Let’s begin with a conversation</p>
+                <h2 className="max-w-3xl font-display text-4xl leading-[0.95] md:text-6xl">
                   Let’s bring your vision to life.
                 </h2>
-                <p className="mt-6 max-w-xl text-sm leading-7 text-primary-foreground/80 md:text-base">
+                <p className="mt-4 max-w-xl text-sm leading-6 text-primary-foreground/80 md:text-base md:leading-7">
                   Ready to transform your home, office or commercial space? Get in touch with P.D. Interior Concepts today. We’d love to discuss your ideas and help create a space you’ll love.
                 </p>
-                <Button asChild size="lg" variant="secondary" className="mt-8 h-12 rounded-none px-6">
+                <Button asChild size="lg" variant="secondary" className="mt-6 h-12 rounded-none px-6">
                   <a href={createWhatsAppUrl()} target="_blank" rel="noreferrer">
                     <MessageCircle aria-hidden="true" />
                     Send a WhatsApp enquiry
@@ -483,7 +510,7 @@ function Index() {
           <div>
             <h2 className="text-xs font-semibold uppercase text-gold">Explore</h2>
             <nav aria-label="Footer navigation" className="mt-4 flex flex-col items-start gap-2 text-sm text-background/80">
-              {navigation.slice(0, 4).map((item) => (
+              {navigation.slice(0, 5).map((item) => (
                 <a key={item.href} href={item.href} className="transition-colors hover:text-background">{item.label}</a>
               ))}
             </nav>

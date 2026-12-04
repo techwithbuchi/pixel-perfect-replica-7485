@@ -147,7 +147,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 4.25rem;
   }
 
   body {
@@ -162,6 +162,11 @@
 .site-header {
   background: color-mix(in oklab, var(--background) 94%, transparent);
   backdrop-filter: blur(16px);
+}
+
+.site-header a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
 }
 
 .hero {
@@ -225,6 +230,7 @@
 }
 
 .gallery-image img {
+  display: block;
   transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
@@ -280,5 +286,19 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero::before {
+    background: linear-gradient(
+      90deg,
+      color-mix(in oklab, var(--ink) 88%, transparent) 0%,
+      color-mix(in oklab, var(--ink) 54%, transparent) 100%
+    );
+  }
+
+  .hero-frame {
+    inset: 0.65rem;
   }
 }
